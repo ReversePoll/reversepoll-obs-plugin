@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/reversepoll/reactions">
+        <file alias="heart.png">reactions/2764.png</file>
+        <file alias="thumbs-up.png">reactions/1f44d.png</file>
+        <file alias="thumbs-down.png">reactions/1f44e.png</file>
+        <file alias="fire.png">reactions/1f525.png</file>
+        <file alias="laugh.png">reactions/1f602.png</file>
+        <file alias="moai.png">reactions/1f5ff.png</file>
+        <file alias="angry.png">reactions/1f621.png</file>
+    </qresource>
+    <qresource prefix="/reversepoll/fonts">
+        <file alias="Inter.ttf">fonts/Inter.ttf</file>
+    </qresource>
+</RCC>
