@@ -1,7 +1,7 @@
 # ReversePoll OBS Plugin
 
 <p align="center">
-  <a href="https://reversepoll.com">
+  <a href="https://reversepoll.com/en/obs-plugin">
     <img src="https://reversepoll.com/android-chrome-192x192.png" alt="ReversePoll" width="128" height="128">
   </a>
 </p>
@@ -9,6 +9,8 @@
 <p align="center"><strong>Manage ReversePoll questions and display them as a live OBS overlay.</strong></p>
 
 A native OBS Studio plugin for managing [ReversePoll](https://reversepoll.com) questions while streaming and displaying them as an overlay in a scene.
+
+**Learn more:** [official OBS Studio Plugin landing page](https://reversepoll.com/en/obs-plugin) · [download releases](https://github.com/ReversePoll/reversepoll-obs-plugin/releases)
 
 **This plugin is intended exclusively for ReversePoll channel owners.** Connecting requires a dedicated OBS token issued for the owner's channel.
 
@@ -78,45 +80,16 @@ rm -rf "$HOME/.config/obs-studio/plugins/reversepoll_obs"
 Do not use this path for Flatpak or Snap OBS installations; their plugin paths
 are different.
 
-## Install on Windows
+## Windows support
 
-Windows builds are experimental. Use one of the following methods.
+Windows support is experimental. No prebuilt Windows archive is currently
+documented here; use the source-build instructions below unless a Windows
+asset is explicitly published on the [GitHub Releases page](https://github.com/ReversePoll/reversepoll-obs-plugin/releases).
 
-### Option 1: download a release
-
-Download the latest Windows x64 archive from the
-[GitHub Releases page](https://github.com/ReversePoll/reversepoll-obs-plugin/releases).
-
-1. Close OBS Studio.
-2. Extract the archive into the OBS installation directory, normally
-   `C:\Program Files\obs-studio`, and allow Windows to merge the directories.
-   Administrator rights may be required.
-3. Start OBS and open **Docks → ReversePoll**.
-
-The archive contains the plugin DLL, its bundled data files and
-`Qt6WebSockets.dll`, which is required by the plugin but is not included in a
-standard OBS installation. Do not replace other Qt DLLs installed by OBS.
-
-The archive has this layout:
-
-```text
-obs-plugins\64bit\reversepoll_obs.dll
-bin\64bit\Qt6WebSockets.dll
-data\obs-plugins\reversepoll_obs\...
-```
-
-If the archive includes `install-windows.ps1`, it can be run from an elevated
-PowerShell prompt after extraction:
-
-```powershell
-Set-ExecutionPolicy -Scope Process Bypass
-& .\install-windows.ps1
-```
-
-### Option 2: build from source
+### Build from source
 
 Use a **Developer PowerShell for Visual Studio**, or adjust the paths below to
-match your installation. The Windows build tested for this project used
+match your installation. The tested Windows build used
 Visual Studio/MSVC, CMake, Ninja, Qt 6.11.1 MSVC x64, OBS Studio 33.0.3
 development files and the OBS dependency archive.
 
